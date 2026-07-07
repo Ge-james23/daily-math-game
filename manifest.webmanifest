@@ -1,0 +1,9 @@
+{
+  "name": "每日三题",
+  "short_name": "每日三题",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f1e8",
+  "theme_color": "#f6f1e8",
+  "description": "二升三数学思维每日练习"
+}
